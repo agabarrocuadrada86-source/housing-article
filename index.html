@@ -1,25 +1,34 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>The New Federal Housing Rule Threatening New York's Mixed-Status Families</title>
 
+  <!-- ORIGINAL FONTS: MONTSERRAT + ROBOTO -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
   <style>
+
     * {
       box-sizing: border-box;
     }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      color: #222;
-      background-color: #fff;
       margin: 0;
       padding: 20px;
+      background-color: #fff;
+      color: #222;
+      font-family: 'Roboto', sans-serif;
+      font-weight: 300;
+      line-height: 1.6;
     }
 
     main {
@@ -27,64 +36,104 @@
       margin: 0 auto;
     }
 
+    /* MAIN IMAGE */
+
     .hero-image {
       width: 100%;
-      margin: 0 0 25px;
+      max-width: 790px;
+      margin: 35px auto 30px;
+      padding: 0 20px;
     }
 
     .hero-image img {
       display: block;
       width: 100%;
+      max-width: 750px;
       height: auto;
+      margin: 0 auto;
     }
 
     .image-credit {
-      font-size: 0.85rem;
+      width: 100%;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 300;
       color: #666;
       margin-top: 8px;
+      line-height: 1.5;
+      text-align: left;
+    }
+
+    /* ARTICLE TITLE */
+
+    header.text {
+      max-width: 850px;
+      margin: 35px auto 45px;
+      padding: 0 25px;
+      text-align: center;
     }
 
     h1 {
-      font-size: 2.2rem;
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(28px, 4vw, 43px);
+      font-weight: 600;
       line-height: 1.2;
-      margin-bottom: 12px;
+      margin-bottom: 25px;
+      color: #111;
     }
 
     h2 {
-      font-size: 1.25rem;
-      line-height: 1.4;
-      font-weight: normal;
+      font-family: 'Roboto', sans-serif;
+      font-size: 18px;
+      font-weight: 300;
+      line-height: 1.6;
       color: #555;
-      margin-top: 0;
-      margin-bottom: 20px;
+      margin: 0 0 25px;
     }
 
-    .byline {
-      font-weight: bold;
-      margin-bottom: 4px;
+    header h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      margin: 8px 0;
+      color: #555;
     }
 
-    .dateline {
-      font-weight: bold;
-      margin-top: 0;
-      margin-bottom: 25px;
+    /* ARTICLE TEXT */
+
+    section.text {
+      max-width: 650px;
+      width: calc(100% - 40px);
+      margin: 0 auto 25px;
+      text-align: left;
     }
 
-    p {
-      margin-bottom: 18px;
+    section.text p {
+      font-family: 'Roboto', sans-serif;
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.75;
+      margin: 0 0 25px;
+      color: #222;
     }
 
     a {
-      color: #1558a6;
+      color: #222;
       text-decoration: underline;
     }
 
-    .graph {
+    a:hover {
+      color: #777;
+    }
+
+    /* MAP AND INTERACTIVE GRAPHICS */
+
+    section.graph {
       width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      margin: 30px auto;
+      max-width: 850px;
+      margin: 35px auto 40px;
+      padding: 0 20px;
+      text-align: center;
     }
 
     .graph iframe {
@@ -92,6 +141,7 @@
       width: 100%;
       max-width: 650px;
       border: none;
+      margin: 0 auto;
     }
 
     .map-frame {
@@ -102,56 +152,101 @@
       height: 450px;
     }
 
+    /* GRAPH CAPTIONS */
+
     .caption {
       width: 100%;
       max-width: 650px;
-      font-size: 0.9rem;
-      line-height: 1.45;
+      font-family: 'Roboto', sans-serif;
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.7;
       color: #555;
-      margin-top: 10px;
+      margin: 12px auto 0;
       text-align: left;
     }
 
-    .sources {
-      margin-top: 35px;
-      padding-top: 20px;
-      border-top: 1px solid #ccc;
-      font-size: 0.95rem;
+    /* SOURCES */
+
+    .container {
+      width: calc(100% - 40px);
+      max-width: 650px;
+      margin: 60px auto 50px;
     }
 
-    .sources h2 {
-      font-size: 1.15rem;
-      font-weight: bold;
+    .source_class h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
       color: #222;
-      margin-bottom: 12px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 12px;
+      margin-bottom: 20px;
     }
 
-    .sources ul {
-      padding-left: 20px;
+    .source_class ul {
+      padding-left: 22px;
     }
 
-    .sources li {
-      margin-bottom: 10px;
+    .source_class li {
+      margin-bottom: 15px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.6;
     }
+
+    /* ORIGINAL DATABASE */
 
     .data-source {
-      margin-top: 25px;
+      width: calc(100% - 40px);
+      max-width: 650px;
+      margin: 25px auto 50px;
       padding-top: 15px;
-      border-top: 1px solid #ccc;
-      font-size: 0.95rem;
+      border-top: 1px solid #ddd;
+      font-family: 'Roboto', sans-serif;
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.6;
     }
 
+    /* MOBILE */
+
     @media (max-width: 600px) {
+
       body {
         padding: 15px;
       }
 
+      .hero-image {
+        margin-top: 20px;
+        padding: 0 5px;
+      }
+
+      header.text {
+        margin: 25px auto 35px;
+        padding: 0 10px;
+      }
+
       h1 {
-        font-size: 1.7rem;
+        font-size: 29px;
       }
 
       h2 {
-        font-size: 1.1rem;
+        font-size: 16px;
+      }
+
+      section.text {
+        width: calc(100% - 20px);
+      }
+
+      section.text p {
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      section.graph {
+        padding: 0 5px;
       }
 
       .graph iframe {
@@ -165,8 +260,23 @@
       .chart-frame {
         height: 400px;
       }
+
+      .caption {
+        font-size: 14px;
+      }
+
+      .container {
+        width: calc(100% - 20px);
+      }
+
+      .data-source {
+        width: calc(100% - 20px);
+      }
+
     }
+
   </style>
+
 </head>
 
 <body>
@@ -175,71 +285,84 @@
 
   <article>
 
-    <!-- NEW YORKER IMAGE -->
+    <!-- HERO IMAGE -->
 
     <figure class="hero-image">
+
       <img
         src="newyorker.jpg"
         alt="Migrants cooking in their apartment in Queens, New York."
         loading="eager"
       >
+
       <figcaption class="image-credit">
         Migrants cooking in their apartment in Queens, New York.
-        (Credit: Illustration by Medar de la Cruz/The New Yorker)
+        <span class="credit">
+          (Credit: Illustration by Medar de la Cruz/The New Yorker)
+        </span>
       </figcaption>
+
     </figure>
 
     <!-- ARTICLE TITLE -->
 
-    <h1>
-      The New Federal Housing Rule Threatening New York's Mixed-Status Families
-    </h1>
+    <header class="text">
 
-    <h2>
-      All public housing residents will have to prove U.S. citizenship starting December 14
-    </h2>
+      <h1>
+        The New Federal Housing Rule Threatening New York's Mixed-Status Families
+      </h1>
 
-    <p class="byline">By Ana Gabarró</p>
+      <h2>
+        All public housing residents will have to prove U.S. citizenship starting December 14
+      </h2>
 
-    <p class="dateline">NEW YORK — December 11, 2026</p>
+      <h4>By Ana Gabarró</h4>
+
+      <h4>NEW YORK — December 11, 2026</h4>
+
+    </header>
 
     <!-- ARTICLE BODY -->
 
-    <p>
-      A new federal rule requires public housing authorities to verify residents'
-      eligible immigration status, potentially affecting mixed-status households,
-      according to the
-      <a
-        href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
-        target="_blank"
-        rel="noopener noreferrer">
-        U.S. Department of Housing and Urban Development
-      </a>.
-      Previously, eligible family members could receive assistance on a prorated
-      basis while other household members had ineligible status.
-    </p>
+    <section class="text">
 
-    <p>
-      This could have a significant impact in New York City, which has the largest
-      total immigrant population of any U.S. city and metropolitan area, according
-      to the
-      <a
-        href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
-        target="_blank"
-        rel="noopener noreferrer">
-        Center for Migration Studies (CMS)
-      </a>.
-    </p>
+      <p>
+        A new federal rule requires public housing authorities to verify residents'
+        eligible immigration status, potentially affecting mixed-status households,
+        according to the
+        <a
+          href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
+          target="_blank"
+          rel="noopener noreferrer">
+          U.S. Department of Housing and Urban Development
+        </a>.
+        Previously, eligible family members could receive assistance on a prorated
+        basis while other household members had ineligible status.
+      </p>
 
-    <p>
-      Nearly one million New Yorkers live in mixed-status households, where at
-      least one family member is undocumented while others have legal immigration
-      status, as reported by the CMS.
-    </p>
+      <p>
+        This could have a significant impact in New York City, which has the largest
+        total immigrant population of any U.S. city and metropolitan area, according
+        to the
+        <a
+          href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
+          target="_blank"
+          rel="noopener noreferrer">
+          Center for Migration Studies (CMS)
+        </a>.
+      </p>
+
+      <p>
+        Nearly one million New Yorkers live in mixed-status households, where at
+        least one family member is undocumented while others have legal immigration
+        status, as reported by the CMS.
+      </p>
+
+    </section>
 
     <!-- INTERACTIVE MAP -->
 
-    <div class="graph">
+    <section class="graph">
 
       <iframe
         class="map-frame"
@@ -255,11 +378,11 @@
         inequalities.
       </p>
 
-    </div>
+    </section>
 
     <!-- INTERACTIVE CHART -->
 
-    <div class="graph">
+    <section class="graph">
 
       <iframe
         class="chart-frame"
@@ -275,62 +398,70 @@
         essential services.
       </p>
 
-    </div>
+    </section>
 
     <!-- LEGAL AID SOCIETY QUOTE -->
 
-    <p>
-      Lucy Newman, a supervising attorney at The Legal Aid Society, warned about
-      the consequences of the new rule:
+    <section class="text">
 
-      “This will worsen the homelessness crisis in New York City and cause
-      irreparable and devastating harm to tens of thousands of people across
-      the United States. It doesn't create any additional resources for these
-      vulnerable families that rely on these federal rental assistants to help
-      make their homes affordable.”
-    </p>
+      <p>
+        Lucy Newman, a supervising attorney at The Legal Aid Society, warned about
+        the consequences of the new rule:
+
+        “This will worsen the homelessness crisis in New York City and cause
+        irreparable and devastating harm to tens of thousands of people across
+        the United States. It doesn't create any additional resources for these
+        vulnerable families that rely on these federal rental assistants to help
+        make their homes affordable.”
+      </p>
+
+    </section>
 
     <!-- SOURCES -->
 
-    <section class="sources">
+    <div class="container">
 
-      <h2>Sources</h2>
+      <section class="source_class">
 
-      <ul>
+        <h2>Sources</h2>
 
-        <li>
-          <a
-            href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
-            target="_blank"
-            rel="noopener noreferrer">
-            U.S. Department of Housing and Urban Development (HUD)
-          </a>.
-          Verification of Eligible Status.
-        </li>
+        <ul>
 
-        <li>
-          <a
-            href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
-            target="_blank"
-            rel="noopener noreferrer">
-            Center for Migration Studies (CMS)
-          </a>.
-          Data Briefing on New York City Immigrants.
-        </li>
+          <li>
+            <a
+              href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
+              target="_blank"
+              rel="noopener noreferrer">
+              U.S. Department of Housing and Urban Development (HUD)
+            </a>.
+            Verification of Eligible Status.
+          </li>
 
-        <li>
-          <a
-            href="https://www.legalaidnyc.org/"
-            target="_blank"
-            rel="noopener noreferrer">
-            The Legal Aid Society
-          </a>.
-          Information on housing rights and immigrant communities.
-        </li>
+          <li>
+            <a
+              href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
+              target="_blank"
+              rel="noopener noreferrer">
+              Center for Migration Studies (CMS)
+            </a>.
+            Data Briefing on New York City Immigrants.
+          </li>
 
-      </ul>
+          <li>
+            <a
+              href="https://www.legalaidnyc.org/"
+              target="_blank"
+              rel="noopener noreferrer">
+              The Legal Aid Society
+            </a>.
+            Information on housing rights and immigrant communities.
+          </li>
 
-    </section>
+        </ul>
+
+      </section>
+
+    </div>
 
     <!-- ORIGINAL DATASET -->
 
@@ -376,4 +507,5 @@
 
 </body>
 </html>
+
 
