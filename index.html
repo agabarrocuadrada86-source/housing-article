@@ -1,412 +1,378 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>The New Federal Housing Rule Threatening New York's Mixed-Status Families</title>
+  <title>The New Federal Housing Rule Threatening New York's Mixed-Status Families</title>
 
-    <!-- FONTS -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-    <!-- FONT AWESOME -->
-    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #fff;
+      margin: 0;
+      padding: 20px;
+    }
 
-    <!-- CSS FILE -->
-    <link rel="stylesheet" type="text/css" href="style.css">
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+    }
 
-    <!-- PAGE DESIGN -->
-    <style>
+    .hero-image {
+      width: 100%;
+      margin: 0 0 25px;
+    }
 
-        * {
-            box-sizing: border-box;
-        }
+    .hero-image img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
 
-        body {
-            margin: 0;
-            padding: 0;
-            background-color: white;
-            color: #222;
-            font-family: 'Roboto', sans-serif;
-            font-weight: 300;
-        }
+    .image-credit {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 8px;
+    }
 
-        /* MAIN IMAGE */
+    h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
 
-        figure {
-            width: 100%;
-            max-width: 790px;
-            margin: 35px auto 30px;
-            padding: 0 20px;
-        }
+    h2 {
+      font-size: 1.25rem;
+      line-height: 1.4;
+      font-weight: normal;
+      color: #555;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
 
-        .main_img {
-            display: block;
-            width: 100%;
-            max-width: 750px;
-            height: auto;
-            margin: 0 auto;
-        }
+    .byline {
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
 
-        figcaption {
-            width: 100%;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 11px;
-            color: #666;
-            margin-top: 8px;
-            line-height: 1.5;
-            text-align: left;
-            padding: 0;
-        }
+    .dateline {
+      font-weight: bold;
+      margin-top: 0;
+      margin-bottom: 25px;
+    }
 
-        .credit {
-            color: #888;
-        }
+    p {
+      margin-bottom: 18px;
+    }
 
-        /* TITLE AND AUTHOR */
+    a {
+      color: #1558a6;
+      text-decoration: underline;
+    }
 
-        header.text {
-            max-width: 850px;
-            margin: 35px auto 45px;
-            padding: 0 25px;
-            text-align: center;
-        }
+    .graph {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 30px auto;
+    }
 
-        h1 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: clamp(28px, 4vw, 43px);
-            font-weight: 600;
-            line-height: 1.2;
-            margin-bottom: 25px;
-            color: #111;
-        }
+    .graph iframe {
+      display: block;
+      width: 100%;
+      max-width: 650px;
+      border: none;
+    }
 
-        header h4 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 13px;
-            font-weight: 600;
-            margin: 8px 0;
-            color: #555;
-        }
+    .map-frame {
+      height: 500px;
+    }
 
-        /* ARTICLE TEXT */
+    .chart-frame {
+      height: 450px;
+    }
 
-        section.text {
-            max-width: 650px;
-            width: calc(100% - 40px);
-            margin: 0 auto 25px;
-            text-align: left;
-        }
+    .caption {
+      width: 100%;
+      max-width: 650px;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      color: #555;
+      margin-top: 10px;
+      text-align: left;
+    }
 
-        section.text h3 {
-            font-family: 'Roboto', sans-serif;
-            font-size: 17px;
-            font-weight: 300;
-            line-height: 1.75;
-            margin: 0 0 25px;
-            color: #222;
-        }
+    .sources {
+      margin-top: 35px;
+      padding-top: 20px;
+      border-top: 1px solid #ccc;
+      font-size: 0.95rem;
+    }
 
-        a {
-            color: #222;
-            text-decoration: underline;
-        }
+    .sources h2 {
+      font-size: 1.15rem;
+      font-weight: bold;
+      color: #222;
+      margin-bottom: 12px;
+    }
 
-        a:hover {
-            color: #777;
-        }
+    .sources ul {
+      padding-left: 20px;
+    }
 
-        /* RESPONSIVE MAP AND GRAPHICS */
+    .sources li {
+      margin-bottom: 10px;
+    }
 
-        section.graph {
-            width: 100%;
-            max-width: 850px;
-            margin: 35px auto 40px;
-            padding: 0 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+    .data-source {
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid #ccc;
+      font-size: 0.95rem;
+    }
 
-        section.graph iframe {
-            display: block;
-            width: 100%;
-            max-width: 650px;
-            margin: 0 auto;
-            border: none;
-        }
+    @media (max-width: 600px) {
+      body {
+        padding: 15px;
+      }
 
-        /* SOURCES */
+      h1 {
+        font-size: 1.7rem;
+      }
 
-        .container {
-            width: calc(100% - 40px);
-            max-width: 650px;
-            margin: 60px auto 50px;
-        }
+      h2 {
+        font-size: 1.1rem;
+      }
 
-        .source_class h3 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 18px;
-            font-weight: 600;
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 12px;
-        }
+      .graph iframe {
+        width: 100%;
+      }
 
-        .source_class ol {
-            padding-left: 22px;
-        }
+      .map-frame {
+        height: 450px;
+      }
 
-        .source {
-            font-family: 'Roboto', sans-serif;
-            font-size: 13px;
-            line-height: 1.6;
-            margin-bottom: 15px;
-        }
-
-        /* MOBILE */
-
-        @media (max-width: 600px) {
-
-            figure {
-                margin-top: 20px;
-            }
-
-            header.text {
-                margin: 25px auto 35px;
-            }
-
-            h1 {
-                font-size: 29px;
-            }
-
-            section.text {
-                width: calc(100% - 40px);
-            }
-
-            section.text h3 {
-                font-size: 16px;
-                line-height: 1.7;
-            }
-
-            section.graph {
-                width: 100%;
-                padding: 0 10px;
-                margin: 25px auto 30px;
-            }
-
-            section.graph iframe {
-                width: 100%;
-                max-width: 100%;
-            }
-
-        }
-
-    </style>
-
+      .chart-frame {
+        height: 400px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <!-- MAIN IMAGE -->
+<main>
 
-    <figure>
-        <img class="main_img"
-             src="newyorker.jpg"
-             alt="Migrants cooking in their apartment in Queens, New York.">
+  <article>
 
-        <figcaption>
-            Migrants cooking in their apartment in Queens, New York.
-            <span class="credit">
-                (Credit: Illustration by Medar de la Cruz/The New Yorker)
-            </span>
-        </figcaption>
+    <!-- NEW YORKER IMAGE -->
+
+    <figure class="hero-image">
+      <img
+        src="newyorker.jpg"
+        alt="Migrants cooking in their apartment in Queens, New York."
+        loading="eager"
+      >
+      <figcaption class="image-credit">
+        Migrants cooking in their apartment in Queens, New York.
+        (Credit: Illustration by Medar de la Cruz/The New Yorker)
+      </figcaption>
     </figure>
 
+    <!-- ARTICLE TITLE -->
 
-    <!-- TITLE AND AUTHOR -->
+    <h1>
+      The New Federal Housing Rule Threatening New York's Mixed-Status Families
+    </h1>
 
-    <header class="text">
+    <h2>
+      All public housing residents will have to prove U.S. citizenship starting December 14
+    </h2>
 
-        <h1>
-            The New Federal Housing Rule Threatening New York's Mixed-Status Families
-        </h1>
+    <p class="byline">By Ana Gabarró</p>
 
-        <h4>By Ana Gabarró</h4>
+    <p class="dateline">NEW YORK — December 11, 2026</p>
 
-        <h4>NEW YORK — December 11, 2026</h4>
+    <!-- ARTICLE BODY -->
 
-    </header>
+    <p>
+      A new federal rule requires public housing authorities to verify residents'
+      eligible immigration status, potentially affecting mixed-status households,
+      according to the
+      <a
+        href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
+        target="_blank"
+        rel="noopener noreferrer">
+        U.S. Department of Housing and Urban Development
+      </a>.
+      Previously, eligible family members could receive assistance on a prorated
+      basis while other household members had ineligible status.
+    </p>
 
+    <p>
+      This could have a significant impact in New York City, which has the largest
+      total immigrant population of any U.S. city and metropolitan area, according
+      to the
+      <a
+        href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
+        target="_blank"
+        rel="noopener noreferrer">
+        Center for Migration Studies (CMS)
+      </a>.
+    </p>
 
-    <!-- INTRODUCTION -->
+    <p>
+      Nearly one million New Yorkers live in mixed-status households, where at
+      least one family member is undocumented while others have legal immigration
+      status, as reported by the CMS.
+    </p>
 
-    <section class="text">
+    <!-- INTERACTIVE MAP -->
 
-        <h3>
-            U.S. citizenship was not determinant for immigrant families to opt for public housing. However, this could change with a new regulation that will take effect on December 14.
-        </h3>
+    <div class="graph">
 
-        <h3>
-            The federal rule requires residents of public housing to prove that they are U.S. citizens in order to remain in their households, as stated by the
-            <a href="https://www.hud.gov/hud-partners/verification-of-eligible-status">
-                U.S. Department of Housing
-            </a>.
-            Previously, these individuals could choose for another family member to do so on their behalf.
-        </h3>
+      <iframe
+        class="map-frame"
+        title="Map showing mixed-status households across New York City's five boroughs"
+        src="https://datawrapper.dwcdn.net/fTA0W/1/"
+        loading="lazy">
+      </iframe>
 
-        <h3>
-            This could have a significant impact in New York City, as it has the largest total immigrant population of any U.S. city and metro area, according to the
-            <a href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/">
-                Center for Migration Studies
-            </a>.
-        </h3>
-
-        <h3>
-            Nearly one million New Yorkers live in mixed-status households, where at least one family member is undocumented while others have legal immigration status, as reported by the CMS.
-        </h3>
-
-    </section>
-
-
-    <!-- RESPONSIVE DATAWRAPPER MAP -->
-
-    <section class="graph">
-
-        <iframe
-            title="Distribution of mixed-status households across New York City's five boroughs"
-            aria-label="Map"
-            id="datawrapper-chart-fTA0W"
-            src="https://datawrapper.dwcdn.net/fTA0W/1/"
-            scrolling="no"
-            frameborder="0"
-            style="width: 100%; border: none;"
-            height="500">
-        </iframe>
-
-    </section>
-
-
-    <!-- MAP EXPLANATION -->
-
-    <section class="text">
-
-        <h3>
-            The map shows the distribution of mixed-status households across the five boroughs, following the latest CMS records. Queens and Brooklyn show particularly strong concentrations, highlighting the geographic dimension of these inequalities.
-        </h3>
-
-        <h3>
-            The graphic highlights these disparities. Overcrowding affects 44.9% of these families, while 50.1% have limited English proficiency. Additionally, 15.9% lack health insurance, illustrating the challenges many families face when accessing essential services.
-        </h3>
-
-    </section>
-
-
-    <!-- RESPONSIVE DATAWRAPPER STATISTICS GRAPHIC -->
-
-    <section class="graph">
-
-        <iframe
-            title="Statistics on overcrowding, limited English proficiency and lack of health insurance among mixed-status families"
-            aria-label="Chart"
-            id="datawrapper-chart-rmt5C"
-            src="https://datawrapper.dwcdn.net/rmt5C/1/"
-            scrolling="no"
-            frameborder="0"
-            style="width: 100%; border: none;"
-            height="400">
-        </iframe>
-
-    </section>
-
-
-    <!-- FINAL QUOTE -->
-
-    <section class="text">
-
-        <h3>
-            Lucy Newman, a supervising attorney at The Legal Aid Society, warned about the consequences of the new rule:
-            “This will worsen the homelessness crisis in New York City and cause irreparable and devastating harm to tens of thousands of people across the United States.”
-        </h3>
-
-    </section>
-
-
-    <!-- SOURCES -->
-
-    <div class="container">
-
-        <section class="source_class">
-
-            <h3><i>Sources</i></h3>
-
-            <ol>
-
-                <li>
-                    <div class="source">
-                        U.S. Department of Housing and Urban Development (HUD),
-                        <a href="https://www.hud.gov/hud-partners/verification-of-eligible-status">
-                            Verification of Eligible Status.
-                        </a>
-                    </div>
-                </li>
-
-                <li>
-                    <div class="source">
-                        Center for Migration Studies,
-                        <a href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/">
-                            Data Briefing on New York City Immigrants.
-                        </a>
-                    </div>
-                </li>
-
-                <li>
-                    <div class="source">
-                        The Legal Aid Society — Lucy Newman, supervising attorney.
-                    </div>
-                </li>
-
-            </ol>
-
-        </section>
+      <p class="caption">
+        The map shows the distribution of mixed-status households across the
+        five boroughs, based on CMS data. Queens and Brooklyn show particularly
+        strong concentrations, highlighting the geographic dimension of these
+        inequalities.
+      </p>
 
     </div>
 
+    <!-- INTERACTIVE CHART -->
 
-    <!-- DATAWRAPPER RESPONSIVE HEIGHT SCRIPT -->
+    <div class="graph">
 
-    <script type="text/javascript">
+      <iframe
+        class="chart-frame"
+        title="Chart showing housing and socioeconomic challenges among mixed-status households"
+        src="https://datawrapper.dwcdn.net/rmt5C/1/"
+        loading="lazy">
+      </iframe>
 
-        window.addEventListener("message", function(event) {
+      <p class="caption">
+        Overcrowding affects 44.9% of these families, while 50.1% have limited
+        English proficiency. Additionally, 15.9% lack health insurance,
+        illustrating the challenges many families face when accessing
+        essential services.
+      </p>
 
-            if (event.data["datawrapper-height"]) {
+    </div>
 
-                var iframes = document.querySelectorAll("iframe");
+    <!-- LEGAL AID SOCIETY QUOTE -->
 
-                for (var chartId in event.data["datawrapper-height"]) {
+    <p>
+      Lucy Newman, a supervising attorney at The Legal Aid Society, warned about
+      the consequences of the new rule:
 
-                    for (var i = 0; i < iframes.length; i++) {
+      “This will worsen the homelessness crisis in New York City and cause
+      irreparable and devastating harm to tens of thousands of people across
+      the United States. It doesn't create any additional resources for these
+      vulnerable families that rely on these federal rental assistants to help
+      make their homes affordable.”
+    </p>
 
-                        if (iframes[i].contentWindow === event.source) {
+    <!-- SOURCES -->
 
-                            iframes[i].style.height =
-                                event.data["datawrapper-height"][chartId] + "px";
+    <section class="sources">
 
-                        }
+      <h2>Sources</h2>
 
-                    }
+      <ul>
 
-                }
+        <li>
+          <a
+            href="https://www.hud.gov/hud-partners/verification-of-eligible-status"
+            target="_blank"
+            rel="noopener noreferrer">
+            U.S. Department of Housing and Urban Development (HUD)
+          </a>.
+          Verification of Eligible Status.
+        </li>
 
-            }
+        <li>
+          <a
+            href="https://cmsny.org/publications/data-briefing-on-new-york-city-immigrants/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Center for Migration Studies (CMS)
+          </a>.
+          Data Briefing on New York City Immigrants.
+        </li>
 
-        });
+        <li>
+          <a
+            href="https://www.legalaidnyc.org/"
+            target="_blank"
+            rel="noopener noreferrer">
+            The Legal Aid Society
+          </a>.
+          Information on housing rights and immigrant communities.
+        </li>
 
-    </script>
+      </ul>
 
+    </section>
+
+    <!-- ORIGINAL DATASET -->
+
+    <p class="data-source">
+      <strong>Original database:</strong>
+
+      <a
+        href="https://docs.google.com/spreadsheets/d/1N1WN5dtU-DpMhhKUbb_JtpPNUXxmcvUv/edit?usp=sharing&ouid=116749596315712322544&rtpof=true&sd=true"
+        target="_blank"
+        rel="noopener noreferrer">
+        View the original dataset
+      </a>
+    </p>
+
+  </article>
+
+</main>
+
+<!-- DATAWRAPPER RESPONSIVE EMBED SCRIPT -->
+
+<script>
+  window.addEventListener("message", function(event) {
+
+    if (event.data && event.data["datawrapper-height"]) {
+
+      var iframes = document.querySelectorAll("iframe");
+
+      for (var chartId in event.data["datawrapper-height"]) {
+
+        for (var i = 0; i < iframes.length; i++) {
+
+          if (iframes[i].contentWindow === event.source) {
+
+            iframes[i].style.height =
+              event.data["datawrapper-height"][chartId] + "px";
+
+          }
+        }
+      }
+    }
+  });
+</script>
 
 </body>
 </html>
